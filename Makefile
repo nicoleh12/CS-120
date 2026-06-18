@@ -1,4 +1,4 @@
-CXX := /usr/bin/g++
+CXX := /ucrt64/bin/g++
 CXXFLAGS := -Wall -Wextra -std=c++17
 TARGET := main
 SRC := main.cpp
